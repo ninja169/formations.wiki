@@ -21,7 +21,7 @@
 
 ---
 
-## 2. Déclaration des Enums en PHP
+## 2. Variantes Enums en PHP
 
 ### 2.1 Pure Enum
 ```php
