@@ -90,7 +90,7 @@ echo $commande->getStatut()->value; // Affiche : en_attente
 
 ```
 
-## Doctine migration
+## 4. Doctine migration
 
 Extrait:
 ```php
